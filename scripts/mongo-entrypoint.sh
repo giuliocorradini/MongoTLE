@@ -97,4 +97,7 @@ fi
 
 # 5) Hand control back to mongod in the foreground.
 log "mongod is up; waiting on pid $MONGOD_PID"
-wait "$MONGOD_PID"
+# A signal interrupts "wait" at once: wait again, until mongod has closed its files.
+while kill -0 "$MONGOD_PID" 2>/dev/null; do
+  wait "$MONGOD_PID" || true
+done
