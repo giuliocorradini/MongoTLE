@@ -1,0 +1,633 @@
+[
+ {
+  "id": "positive-09-0",
+  "kind": "positive",
+  "minute": 9,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 540,
+  "window_s": 600,
+  "ra_deg": 205.62579777573322,
+  "dec_deg": -23.867221924637768,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [
+   40350,
+   45151,
+   53076,
+   54191,
+   61545,
+   63046
+  ],
+  "time": "2026-07-10T16:40:38.323Z"
+ },
+ {
+  "id": "positive-07-0",
+  "kind": "positive",
+  "minute": 7,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 420,
+  "window_s": 600,
+  "ra_deg": 220.57068534241435,
+  "dec_deg": -5.940207225455702,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [
+   37779,
+   53088,
+   53130,
+   59169,
+   62252,
+   68186
+  ],
+  "time": "2026-07-10T16:38:38.323Z"
+ },
+ {
+  "id": "empty-10-0",
+  "kind": "empty",
+  "minute": 10,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 600,
+  "window_s": 600,
+  "ra_deg": 156.9256382932296,
+  "dec_deg": 24.691208497057385,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [],
+  "time": "2026-07-10T16:41:38.323Z"
+ },
+ {
+  "id": "positive-04-0",
+  "kind": "positive",
+  "minute": 4,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 240,
+  "window_s": 600,
+  "ra_deg": 88.39185124677672,
+  "dec_deg": 42.75297623622068,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [
+   36112,
+   54097,
+   66847
+  ],
+  "time": "2026-07-10T16:35:38.323Z"
+ },
+ {
+  "id": "positive-15-9",
+  "kind": "positive",
+  "minute": 15,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 900,
+  "window_s": 600,
+  "ra_deg": 260.8148294967153,
+  "dec_deg": 51.550346619506506,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [
+   42840,
+   45703,
+   59436
+  ],
+  "time": "2026-07-10T16:46:38.323Z"
+ },
+ {
+  "id": "empty-03-4",
+  "kind": "empty",
+  "minute": 3,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 180,
+  "window_s": 600,
+  "ra_deg": 200.4613012916253,
+  "dec_deg": 71.48331732339766,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [],
+  "time": "2026-07-10T16:34:38.323Z"
+ },
+ {
+  "id": "empty-09-5",
+  "kind": "empty",
+  "minute": 9,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 540,
+  "window_s": 600,
+  "ra_deg": 170.33102173886454,
+  "dec_deg": 32.194781526351306,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [],
+  "time": "2026-07-10T16:40:38.323Z"
+ },
+ {
+  "id": "empty-13-1",
+  "kind": "empty",
+  "minute": 13,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 780,
+  "window_s": 600,
+  "ra_deg": 267.3908793135626,
+  "dec_deg": 40.52589332282906,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [],
+  "time": "2026-07-10T16:44:38.323Z"
+ },
+ {
+  "id": "empty-14-0",
+  "kind": "empty",
+  "minute": 14,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 840,
+  "window_s": 600,
+  "ra_deg": 87.3631993294457,
+  "dec_deg": 61.469547918730825,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [],
+  "time": "2026-07-10T16:45:38.323Z"
+ },
+ {
+  "id": "positive-08-2",
+  "kind": "positive",
+  "minute": 8,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 480,
+  "window_s": 600,
+  "ra_deg": 255.00085775427925,
+  "dec_deg": 8.326225833281567,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [
+   65967
+  ],
+  "time": "2026-07-10T16:39:38.323Z"
+ },
+ {
+  "id": "positive-03-7",
+  "kind": "positive",
+  "minute": 3,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 180,
+  "window_s": 600,
+  "ra_deg": 283.50663792851446,
+  "dec_deg": 70.36326720127063,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [
+   52786,
+   53867
+  ],
+  "time": "2026-07-10T16:34:38.323Z"
+ },
+ {
+  "id": "positive-01-0",
+  "kind": "positive",
+  "minute": 1,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 60,
+  "window_s": 600,
+  "ra_deg": 197.02579092596213,
+  "dec_deg": -7.511957326621452,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [
+   62804,
+   63599,
+   64069
+  ],
+  "time": "2026-07-10T16:32:38.323Z"
+ },
+ {
+  "id": "empty-07-6",
+  "kind": "empty",
+  "minute": 7,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 420,
+  "window_s": 600,
+  "ra_deg": 171.87480947096017,
+  "dec_deg": 38.601239894599516,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [],
+  "time": "2026-07-10T16:38:38.323Z"
+ },
+ {
+  "id": "positive-14-4",
+  "kind": "positive",
+  "minute": 14,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 840,
+  "window_s": 600,
+  "ra_deg": 283.6166025527706,
+  "dec_deg": 38.705571050461714,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [
+   43753,
+   48356,
+   51807,
+   57693,
+   68240,
+   68253
+  ],
+  "time": "2026-07-10T16:45:38.323Z"
+ },
+ {
+  "id": "empty-15-1",
+  "kind": "empty",
+  "minute": 15,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 900,
+  "window_s": 600,
+  "ra_deg": 185.78329235348687,
+  "dec_deg": 63.76508118886651,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [],
+  "time": "2026-07-10T16:46:38.323Z"
+ },
+ {
+  "id": "empty-11-1",
+  "kind": "empty",
+  "minute": 11,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 660,
+  "window_s": 600,
+  "ra_deg": 161.33835465554932,
+  "dec_deg": 32.45331534136284,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [],
+  "time": "2026-07-10T16:42:38.323Z"
+ },
+ {
+  "id": "empty-12-1",
+  "kind": "empty",
+  "minute": 12,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 720,
+  "window_s": 600,
+  "ra_deg": 193.85804386415484,
+  "dec_deg": -1.9928184590091726,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [],
+  "time": "2026-07-10T16:43:38.323Z"
+ },
+ {
+  "id": "empty-06-0",
+  "kind": "empty",
+  "minute": 6,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 360,
+  "window_s": 600,
+  "ra_deg": 187.21239299729186,
+  "dec_deg": 41.44751825589992,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [],
+  "time": "2026-07-10T16:37:38.323Z"
+ },
+ {
+  "id": "empty-01-5",
+  "kind": "empty",
+  "minute": 1,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 60,
+  "window_s": 600,
+  "ra_deg": 208.9516181668813,
+  "dec_deg": 28.051511037077805,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [],
+  "time": "2026-07-10T16:32:38.323Z"
+ },
+ {
+  "id": "empty-08-12",
+  "kind": "empty",
+  "minute": 8,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 480,
+  "window_s": 600,
+  "ra_deg": 107.80817002293985,
+  "dec_deg": 46.00714738681147,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [],
+  "time": "2026-07-10T16:39:38.323Z"
+ },
+ {
+  "id": "empty-05-3",
+  "kind": "empty",
+  "minute": 5,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 300,
+  "window_s": 600,
+  "ra_deg": 160.68128619080116,
+  "dec_deg": 23.149472260809354,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [],
+  "time": "2026-07-10T16:36:38.323Z"
+ },
+ {
+  "id": "positive-05-0",
+  "kind": "positive",
+  "minute": 5,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 300,
+  "window_s": 600,
+  "ra_deg": 342.53402068369536,
+  "dec_deg": 53.25511150231625,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [
+   45141,
+   45163,
+   55317
+  ],
+  "time": "2026-07-10T16:36:38.323Z"
+ },
+ {
+  "id": "positive-06-0",
+  "kind": "positive",
+  "minute": 6,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 360,
+  "window_s": 600,
+  "ra_deg": 114.85598797955804,
+  "dec_deg": 29.53944595449368,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [
+   24876
+  ],
+  "time": "2026-07-10T16:37:38.323Z"
+ },
+ {
+  "id": "positive-02-1",
+  "kind": "positive",
+  "minute": 2,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 120,
+  "window_s": 600,
+  "ra_deg": 107.43049807358042,
+  "dec_deg": 14.972900317394556,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [
+   41860
+  ],
+  "time": "2026-07-10T16:33:38.323Z"
+ },
+ {
+  "id": "empty-04-5",
+  "kind": "empty",
+  "minute": 4,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 240,
+  "window_s": 600,
+  "ra_deg": 236.09988848543577,
+  "dec_deg": 46.755274276538096,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [],
+  "time": "2026-07-10T16:35:38.323Z"
+ },
+ {
+  "id": "empty-02-7",
+  "kind": "empty",
+  "minute": 2,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 120,
+  "window_s": 600,
+  "ra_deg": 150.69788146625115,
+  "dec_deg": 0.36365668988253064,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [],
+  "time": "2026-07-10T16:33:38.323Z"
+ },
+ {
+  "id": "positive-10-1",
+  "kind": "positive",
+  "minute": 10,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 600,
+  "window_s": 600,
+  "ra_deg": 124.29064231202376,
+  "dec_deg": -1.6311418524368246,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [
+   39120,
+   67044
+  ],
+  "time": "2026-07-10T16:41:38.323Z"
+ },
+ {
+  "id": "positive-11-1",
+  "kind": "positive",
+  "minute": 11,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 660,
+  "window_s": 600,
+  "ra_deg": 202.9781277797311,
+  "dec_deg": -5.7702800021005265,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [
+   41937,
+   55163
+  ],
+  "time": "2026-07-10T16:42:38.323Z"
+ },
+ {
+  "id": "positive-12-1",
+  "kind": "positive",
+  "minute": 12,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 720,
+  "window_s": 600,
+  "ra_deg": 215.9490891459482,
+  "dec_deg": -1.3424795682645094,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [
+   41384,
+   53086,
+   59402
+  ],
+  "time": "2026-07-10T16:43:38.323Z"
+ },
+ {
+  "id": "positive-13-1",
+  "kind": "positive",
+  "minute": 13,
+  "observer": {
+   "name": "modena",
+   "lat": 44.6471,
+   "lon": 10.9252,
+   "elevation_m": 34.0
+  },
+  "t0_s": 780,
+  "window_s": 600,
+  "ra_deg": 44.9907966414119,
+  "dec_deg": 57.52042494120669,
+  "fov_v_arcmin": 30.0,
+  "fov_h_arcmin": 40.0,
+  "expected_ids_reference": [
+   44949,
+   51643,
+   53917,
+   61882
+  ],
+  "time": "2026-07-10T16:44:38.323Z"
+ }
+]

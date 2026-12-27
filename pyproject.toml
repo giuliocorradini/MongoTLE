@@ -1,0 +1,56 @@
+[project]
+name = "mongotle"
+version = "0.1.0"
+description = "Positions of the satellites precomputed in MongoDB, to know what crosses the sky and when"
+readme = "README.md"
+authors = [
+    { name = "Giulio Corradini" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.11.0",
+    "numpy>=2.5.0",
+    "pymongo>=4.17.0",
+    "python-dotenv>=1.2.2",
+    "sgp4>=2.25",
+    "skyfield>=1.54",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.13,<0.10.0"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["mongo: needs a reachable MongoDB server (skipped automatically otherwise)"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+    "ruff>=0.17.7",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "D"]
+ignore = [
+    "D105",  # magic methods need no docstring
+    "D107",  # __init__ documented on the class
+    "D202",  # a blank line separates the docstring from the body
+    "D415",  # module docstrings start with the file name
+    "E741",  # single-letter physics names (l, O) are intentional
+]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D"]
+"scripts/*" = ["D"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["mongotle"]

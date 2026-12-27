@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+.venv
+.pytest_cache/
+.ruff_cache/
+
+# Credentials
+.env
+
+# Catalogs: downloaded, see README.md
+data/tle_cache/
+data/snapshots/*
+!data/snapshots/.gitkeep
+
+# Results of the benchmarks
+bench_out/
+
+.DS_Store

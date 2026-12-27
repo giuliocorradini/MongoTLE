@@ -1,0 +1,35 @@
+services:
+  mongo:
+    image: mongo:7.0.37
+    container_name: mongotle-mongo
+    restart: unless-stopped
+    entrypoint: ["/bin/bash", "/docker-entrypoint-init/mongo-entrypoint.sh"]
+    environment:
+      MONGO_REPLICA_SET: ${MONGO_REPLICA_SET:-rs0}
+      MONGO_ADVERTISED_HOST: ${MONGO_ADVERTISED_HOST:-localhost}
+      MONGO_ROOT_USERNAME: ${MONGO_ROOT_USERNAME:?set MONGO_ROOT_USERNAME in .env}
+      MONGO_ROOT_PASSWORD: ${MONGO_ROOT_PASSWORD:?set MONGO_ROOT_PASSWORD in .env}
+      MONGO_APP_USERNAME: ${MONGO_APP_USERNAME:?set MONGO_APP_USERNAME in .env}
+      MONGO_APP_PASSWORD: ${MONGO_APP_PASSWORD:?set MONGO_APP_PASSWORD in .env}
+      MONGO_DB: ${MONGO_DB:-mongotle}
+      WT_CACHE_GB: ${WT_CACHE_GB:-2}
+    ports:
+      - "${MONGO_PORT:-27017}:27017"
+    volumes:
+      - mongo-data:/data/db
+      - mongo-config:/data/configdb
+      - mongo-keyfile:/etc/mongo-keyfile
+      - ./scripts:/docker-entrypoint-init:ro
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - mongosh --quiet --host 127.0.0.1 -u "$$MONGO_ROOT_USERNAME" -p "$$MONGO_ROOT_PASSWORD" --authenticationDatabase admin --eval "db.adminCommand('ping').ok" || exit 1
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 40s
+
+volumes:
+  mongo-data:
+  mongo-config:
+  mongo-keyfile:
